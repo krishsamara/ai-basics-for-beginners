@@ -17,7 +17,7 @@ Many beginners start using AI tools without knowing how to ask good questions, w
 | Guide | Topic | Status |
 |-------|-------|--------|
 | | [01 - Prompting Basics](guides/01-prompting-basics.md) | How to ask AI clear questions and get better answers | Published |
-| 02 - AI Agents Explained | What AI agents are, how they work, and their limits | Coming soon |
+| | [02 - AI Agents Explained](guides/02-ai-agents-explained.md) | What AI agents are, how they work, and their limits | Published |
 | 03 - Common Mistakes | Where AI goes wrong and how to check its answers | Coming soon |
 | Glossary | Simple definitions of common AI terms | Coming soon |
 
